@@ -1,0 +1,14 @@
+﻿
+=== Reservation created: Reservation{id=1, salle=Salle A, version=0}
+  tx1 loaded with version = 0
+  tx2 loaded with version = 0
+=== Transaction 1 updates to 'Salle B' ===
+  success, new version = 1
+=== Transaction 2 updates to 'Salle C' with the stale version ===
+  conflict detected: OptimisticLockException
+  message: Row was updated or deleted by another transaction (or unsaved-value mapping was incorrect) : 
+[com.example.model.Reservation#1]
+=== Final state: Reservation{id=1, salle=Salle B, version=1}
+  the change of transaction 2 was NOT applied (expected)
+
+

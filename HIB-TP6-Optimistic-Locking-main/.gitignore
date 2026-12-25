@@ -1,0 +1,6 @@
+target/
+*.log
+_*.log
+cp.txt
+.idea/
+*.iml

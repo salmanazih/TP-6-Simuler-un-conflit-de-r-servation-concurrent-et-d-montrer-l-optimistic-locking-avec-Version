@@ -1,0 +1,9 @@
+﻿
+=== Reservation created: Reservation{id=1, salle=Salle A, version=0}
+=== Transaction 1 updates to 'Salle B' ===
+  success
+=== Transaction 2 wants 'Salle C', with retry ===
+  applied after retry, new version = 2
+=== Final state: Reservation{id=1, salle=Salle C, version=2}
+
+
